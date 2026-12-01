@@ -240,7 +240,7 @@ html.lat .bm-l,html[data-l="ja"] .bm-l,html[data-l="ko"] .bm-l{letter-spacing:.0
   .bm-c .bm-l{padding-left:5%!important}
   .bm-c .bm-i{padding:14px 5% 18px}
 }
-@media (min-width:901px){.hero{margin-top:-5.4vw}}
+@media (min-width:901px){.hero{margin-top:-4.4vw}}
 
 /* LINE 浮動按鈕 */
 .line-fab{position:fixed;right:20px;bottom:20px;z-index:80;display:flex;align-items:center;gap:8px;background:#06C755;color:#fff;padding:12px 18px 12px 14px;border-radius:999px;font-size:14px;font-weight:500;letter-spacing:.06em;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:transform .2s,box-shadow .2s}
