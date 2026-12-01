@@ -6,8 +6,8 @@ a:hover{color:#0E0E0E}
 
 /* 頁首與選單 */
 .site-header{padding:18px 3.2vw;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;position:relative;z-index:60}
-.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}
-.brand img{height:44px;width:auto;display:block}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.brand img{height:28px;width:auto;display:block}
 .site-nav{display:flex;flex-wrap:wrap;gap:36px;align-items:center;font-size:15px;letter-spacing:.2em}
 .site-nav .boxed{border:1px solid #6B6B6B;padding:12px 18px}
 
@@ -240,3 +240,4 @@ html.lat .bm-l,html[data-l="ja"] .bm-l,html[data-l="ko"] .bm-l{letter-spacing:.0
   .bm-c .bm-l{padding-left:5%!important}
   .bm-c .bm-i{padding:14px 5% 18px}
 }
+@media (min-width:901px){.hero{margin-top:-4.4vw}}
