@@ -1,6 +1,7 @@
 /* Tawk.to 即時對話（訪客免註冊）
    隱藏 Tawk 預設圓形圖示，改用和 LINE 同款的圓角長條按鈕「Instant Talk」，放在左下角。 */
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+Tawk_API.customStyle={visibility:{desktop:{position:"bl",xOffset:20,yOffset:20},mobile:{position:"bl",xOffset:8,yOffset:8}}};
 (function(){
 var css=document.createElement('style');
 css.textContent='.tk-fab{position:fixed;left:20px;bottom:20px;z-index:80;display:flex;align-items:center;gap:8px;background:#2F7FA3;color:#fff;border:0;cursor:pointer;font-family:inherit;padding:12px 18px 12px 14px;border-radius:999px;font-size:14px;font-weight:500;letter-spacing:.06em;line-height:1.2;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:transform .2s,box-shadow .2s}.tk-fab:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.28)}.tk-fab svg{width:22px;height:22px;flex:none}@media (max-width:600px){.tk-fab{left:14px;bottom:14px;padding:11px 16px 11px 12px}}';
