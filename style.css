@@ -247,3 +247,35 @@ html.lat .bm-l,html[data-l="ja"] .bm-l,html[data-l="ko"] .bm-l{letter-spacing:.0
 .line-fab:hover{color:#fff;transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.28)}
 .line-fab svg{width:22px;height:22px;flex:none}
 @media (max-width:600px){.line-fab{right:14px;bottom:14px;padding:11px 16px 11px 12px}}
+
+/* 包裝盒 */
+body.pg{background:#F2F2F2}
+.pk-page{padding-top:56px}
+.pk{display:grid;grid-template-columns:366fr 405fr 792fr;grid-template-rows:419fr 386fr 443fr 359fr;gap:17px 20px;aspect-ratio:1603/1658;margin-top:2.6%}
+.pk-p{position:relative;background:#fff;min-width:0}
+.pk-a{grid-column:1/4;grid-row:1;z-index:3}
+.pk-c{grid-column:1;grid-row:2}.pk-d{grid-column:2;grid-row:2}.pk-e{grid-column:3;grid-row:2}
+.pk-f{grid-column:1;grid-row:3;z-index:5}.pk-g{grid-column:2;grid-row:3}.pk-h{grid-column:3;grid-row:3;z-index:4}
+.pk-i{grid-column:1/4;grid-row:4}
+.pk-l{position:absolute;top:2.4%;margin:0;display:flex;align-items:center;gap:10px;font-size:12px;font-weight:400;letter-spacing:.14em;line-height:1.4;white-space:nowrap;z-index:6}
+.pk-l::before{content:"";flex:none;width:7px;height:14px;background:#3B8905}
+.pi{position:absolute}
+.pi img{display:block;width:100%;height:100%;object-fit:contain}
+.pk-hang{z-index:7}
+.pk-hang img{object-position:center top}
+.pk-cards,.pk-hangs{display:contents}
+html.lat .pk-l,html[data-l="ja"] .pk-l,html[data-l="ko"] .pk-l{letter-spacing:.04em}
+@media (min-width:901px){
+html.lat .pk-wrap,html[data-l="ja"] .pk-wrap,html[data-l="ko"] .pk-wrap{white-space:normal;max-width:86%;line-height:1.3;align-items:flex-start}
+html.lat .pk-zip,html[data-l="ja"] .pk-zip,html[data-l="ko"] .pk-zip{white-space:normal;max-width:11.5%;line-height:1.3;align-items:flex-start}
+}
+@media (max-width:900px){
+  .pk{display:block;aspect-ratio:auto;margin-top:0}
+  .pk-p{margin-bottom:14px;padding:18px 5% 20px;display:flex;flex-direction:column;gap:16px;align-items:center}
+  .pk-l{position:static!important;align-self:flex-start;white-space:normal;max-width:none!important}
+  .pi{position:static!important;width:100%!important;height:auto!important;flex:none}
+  .pi img{height:auto;max-height:380px}
+  .pk-cards,.pk-hangs{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;width:100%}
+  .pk-cards .pi{width:29%!important}.pk-cards .pi img{max-height:150px}
+  .pk-hangs .pi{width:44%!important}
+}
