@@ -279,3 +279,29 @@ html.lat .pk-zip,html[data-l="ja"] .pk-zip,html[data-l="ko"] .pk-zip{white-space
   .pk-cards .pi{width:29%!important}.pk-cards .pi img{max-height:150px}
   .pk-hangs .pi{width:44%!important}
 }
+
+/* 布樣掛卡 */
+body.sw-body{background:#E6E6E6}
+.sw-page h1{margin-bottom:0}
+.sw{position:relative;container-type:inline-size;aspect-ratio:1603/1658;margin-top:2.6%}
+.sw-i,.sw-p,.sw-l{position:absolute}
+.sw-i img{display:block;width:100%;height:100%;object-fit:cover}
+.sw-top{z-index:3}
+.sw-p{background:#fff}
+.sw-p:not(.sw-p2){padding:3.6% 3% 0 2.5%;box-sizing:border-box;z-index:1}
+.sw-h{font-size:2.5cqw;line-height:1.45;font-weight:700;letter-spacing:.04em;margin:0 0 2.6cqw;max-width:66%}
+.sw-t{font-size:1.38cqw;line-height:2.05;letter-spacing:.06em;color:#333;margin:0;max-width:62%}
+.sw-l{margin:0;display:flex;align-items:center;gap:10px;font-size:12px;font-weight:400;letter-spacing:.14em;line-height:1.4;white-space:nowrap;z-index:2}
+.sw-l::before{content:"";flex:none;width:7px;height:14px;background:#3B8905}
+html.lat .sw-h,html[data-l="ja"] .sw-h,html[data-l="ko"] .sw-h{font-size:1.9cqw;letter-spacing:.01em;max-width:66%}
+html.lat .sw-t,html[data-l="ja"] .sw-t,html[data-l="ko"] .sw-t{letter-spacing:.02em;line-height:1.7;font-size:1.1cqw;max-width:62%}
+@media (max-width:900px){
+  .sw{display:flex;flex-direction:column;gap:14px;aspect-ratio:auto;margin-top:0}
+  .sw-i,.sw-p,.sw-l{position:static!important;width:100%!important;height:auto!important}
+  .sw-p2{display:none}
+  .sw-p:not(.sw-p2){padding:22px 6%}
+  .sw-h{font-size:21px;max-width:none}.sw-t{font-size:14.5px;max-width:none;line-height:1.9}
+  .sw-l{background:#fff;padding:14px 6% 0;margin-bottom:-14px}
+  .sw-top{z-index:auto}
+}
+.sw-top img{object-fit:contain;object-position:right top}
